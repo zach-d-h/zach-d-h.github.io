@@ -1,5 +1,6 @@
 # Handshake Guide for Virginia Tech Students
 [FULL COPY PASTE OF THE ENTIRE DOCUMENT]
+[Everything pasted in pretty well except for a couple of things with the table of contents. The only major thing we should probably do is give each major section it's own page instead of having it all on one page, since he brought that up a lot in class.]
 
 While Handshake already has a massive FAQ for technical troubleshooting, this guide explains how to get the most out of Handshake for its intended features. This includes both technical step-by-step instructions, as well as recommendations for best practices.
 
