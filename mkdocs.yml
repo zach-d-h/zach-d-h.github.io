@@ -2,3 +2,15 @@ site_name: VT Handshake Guide
 site_url: https://zach-d-h.github.io/site
 theme:
   name: material
+  palette:
+    primary: custom
+
+nav:
+  - Home: index.md
+  - "The Job Search": The-Job-Search.md
+  - "University Events, Career Fairs, and Workshops": University-Events__Career-Fairs__Workshops.md
+  - "Account and Profile Setup": Account-and-Profile-Setup.md
+  - "More Resources": More-Resources.md
+
+extra_css:
+  - stylesheets/extra.css
