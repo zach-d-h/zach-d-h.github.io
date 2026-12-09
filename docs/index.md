@@ -3,7 +3,7 @@ While Handshake already has a massive FAQ for technical troubleshooting, this gu
 
 This guide focuses on Virginia Tech students, since the way each university uses Handshake may be different. Compared to LinkedIn, Handshake specifically aims to aid college students and recent graduates by highlighting opportunities tailored towards those with less professional experience. Additionally, Virginia Tech's alumni network ranks as one of the best, so Handshake provides a great space to connect with those alumni for career networking.
 
-#### Why use Handshake? -- Handshake vs LinkedIn
+#### Why use Handshake? — Handshake vs LinkedIn
 
 
 | Handshake | LinkedIn |
