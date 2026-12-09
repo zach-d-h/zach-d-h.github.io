@@ -1,4 +1,4 @@
-# More Resources
+# **More Resources**
 Handshake's technical FAQ:
 <br>
 [https://support.joinhandshake.com/hc/en-us/categories/202711128-Student-Alumni](https://support.joinhandshake.com/hc/en-us/categories/202711128-Student-Alumni)
