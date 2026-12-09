@@ -7,7 +7,8 @@ theme:
 
 nav:
   - Home: index.md
-  - "The Job Search": The-Job-Search.md
+  - "The Internship & Job Search": The-Internship-&-Job-Search.md
+  - "Campus Opportunities": Campus-Opportunities.md
   - "University Events, Career Fairs, and Workshops": University-Events__Career-Fairs__Workshops.md
   - "Account and Profile Setup": Account-and-Profile-Setup.md
   - "More Resources": More-Resources.md

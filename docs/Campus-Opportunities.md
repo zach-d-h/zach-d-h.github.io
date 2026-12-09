@@ -1,4 +1,5 @@
-## **Campus Opportunities**
+# **Campus Opportunities**
+
 A great feature included in your access to Handshake is the ability to find open opportunities at Virginia Tech. Departments at Virginia Tech post internship opportunities and part-time jobs throughout the academic year. Below, you'll find an overview of how to access and apply to them.
 
 ### **Campus internEXP**

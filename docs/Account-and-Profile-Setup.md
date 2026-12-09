@@ -1,4 +1,5 @@
-# Account and Profile Setup
+# **Account and Profile Setup**
+
 Handshake provides many options when first creating an account. Below are the most important features.
 
 ### **Login and Setup**
