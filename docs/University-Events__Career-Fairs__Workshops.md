@@ -1,4 +1,4 @@
-# University Events, Career Fairs, and Workshops
+# **University Events, Career Fairs, and Workshops**
 Virginia Tech hosts a variety of career-related events for students throughout the semester that you can discover and register for through Handshake. These events provide opportunities to connect with employers and develop professional skills. 
 
 Handshake organizes these events into four main categories: 
