@@ -1,4 +1,5 @@
 # **The Internship & Job Search**
+
 As you might expect, Handshake offers a wide range of features for you to customize your internship or job search. You can narrow down the variety of jobs Handshake offers using filters, and you can browse internship opportunities specifically for Virginia Tech students.
 
 ## **Exploring Job Opportunities**
