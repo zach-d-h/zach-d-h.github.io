@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://zach-d-h.github.io/site/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://zach-d-h.github.io/site/Account-and-Profile-Setup/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
+    </url>
+    <url>
+         <loc>https://zach-d-h.github.io/site/Campus-Opportunities/</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://zach-d-h.github.io/site/More-Resources/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
-         <loc>https://zach-d-h.github.io/site/The-Job-Search/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <loc>https://zach-d-h.github.io/site/The-Internship-%26-Job-Search/</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://zach-d-h.github.io/site/University-Events__Career-Fairs__Workshops/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
 </urlset>
